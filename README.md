@@ -8,8 +8,8 @@ Climatologies and Anomalies of Sentinel-3 OLCI imagery (2016-2026) water quality
 For more information about these products, please refer to the [Sentinel-3 Ocean Colour Level-2 Data Guide](https://user.eumetsat.int/resources/user-guides/sentinel-3-ocean-colour-level-2-data-guide).
 
 ## Credits
-* **Dashboard Creator & Author:** Raymond Infante, MSc
-* **Uploaded & Hosted by:** Alba Guzmán Morales, MSc
+* **Dashboard Creator & Author:** Raymond Infante
+* **Uploaded & Hosted by:** Alba L. Guzmán-Morales
 
 ## Funding 
 Sponsored by the **NASA IDS Program (NNH22ZDA001N)**.
